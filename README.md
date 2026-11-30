@@ -49,7 +49,7 @@ Select **Sway Noir** on the login screen, or run from a text console:
 | `Super+1..0` / `Super+n` / `Super+p` | Workspace / next / previous |
 | `Super+Shift+t` | Theme and Waybar position menu |
 | `Super+Shift+c` | Reload configuration |
-| `Super+Shift+x` / `Super+Shift+e` | Lock / exit |
+| `Super+Shift+x` / `Super+Shift+s` / `Super+Shift+e` | Lock / suspend / exit |
 | `Print` / `Shift+Print` | Region / full screenshot |
 
 ## Themes
