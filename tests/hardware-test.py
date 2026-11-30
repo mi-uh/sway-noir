@@ -171,6 +171,10 @@ class HardwareTests(unittest.TestCase):
         self.assertEqual(self.run_status("gpu", "1", NVIDIA_REPLY=" 7 ,  54 \n"), "7 · 54°\n")
         self.assertEqual(self.nvidia_log.read_text().splitlines()[-1], "1")
 
+    def test_fractional_nvidia_temperature_is_truncated(self):
+        self.nvidia()
+        self.assertEqual(self.run_status("gpu", NVIDIA_REPLY="0, 33.66\n"), "0 · 33°\n")
+
     def test_missing_nvidia_temperature_keeps_utilization(self):
         self.nvidia()
         for value in ("N/A", "[Not Supported]", "", "999", "$(false)"):
